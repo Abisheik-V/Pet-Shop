@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PetShop - Contact Us</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+<style>
+  body { font-family: Arial, sans-serif; background:#fefefe; margin:0; }
+  .navbar { background:#5ab9ea; }
+  .navbar-brand, .nav-link { color:#fff !important; font-weight: bolder; }
+  .nav-link:hover { color:#ffd166 !important; }
+  .hero { background:#ffd166; padding:80px 0; text-align:center; border-bottom:5px solid #5ab9ea; }
+  .hero h1 { font-size:3rem; color:#333; margin-bottom:10px; }
+  .hero p { font-size:1.2rem; color:#555; }
+  .contact-section { padding:60px 0; }
+  .contact-section h2 { text-align:center; margin-bottom:40px; color:#333; }
+  .contact-form { max-width:600px; margin:auto; background:#fff; padding:30px; border-radius:10px; box-shadow:0 0 20px rgba(0,0,0,0.1); }
+  .btn-submit { background:#ffd166; color:#333; font-weight:bold; width:100%; }
+  .map { margin-top:50px; border-radius:10px; overflow:hidden; }
+  footer { background:#5ab9ea; color:#fff; padding:40px 0; }
+  footer a:hover {
+      color: hsl(125, 20%, 13%) !important;
+    }
+    /* Small devices (phones, 0px - 576px) */
+@media (max-width: 576px) {
+  .hero h1 { font-size: 2rem; }
+  .hero p { font-size: 1rem; }
+  .about-section p, .contact-section p, .blog-card-body p { font-size: 0.9rem; }
+  .navbar-nav { text-align: center; }
+  .blog-card img { height: 150px; }
+  .team-card img { width: 120px; height: 120px; }
+  .login-form, .contact-form { padding: 20px; }
+  .btn { font-size: 0.9rem; }
+}
+
+/* Medium devices (tablets, 577px - 768px) */
+@media (min-width: 577px) and (max-width: 768px) {
+  .hero h1 { font-size: 2.5rem; }
+  .hero p { font-size: 1.1rem; }
+  .about-section p, .contact-section p, .blog-card-body p { font-size: 1rem; }
+  .team-card img { width: 140px; height: 140px; }
+  .blog-card img { height: 180px; }
+  .login-form, .contact-form { padding: 25px; }
+}
+
+/* Large devices (desktops, 769px - 1200px) */
+@media (min-width: 769px) and (max-width: 1200px) {
+  .hero h1 { font-size: 2.8rem; }
+  .hero p { font-size: 1.15rem; }
+  .about-section p, .contact-section p, .blog-card-body p { font-size: 1.05rem; }
+  .team-card img { width: 160px; height: 160px; }
+  .blog-card img { height: 200px; }
+  .login-form, .contact-form { padding: 30px; }
+}
+
+/* Extra large devices (large desktops, 1201px+) */
+@media (min-width: 1201px) {
+  .hero h1 { font-size: 3rem; }
+  .hero p { font-size: 1.2rem; }
+  .about-section p, .contact-section p, .blog-card-body p { font-size: 1.1rem; }
+  .team-card img { width: 180px; height: 180px; }
+  .blog-card img { height: 220px; }
+  .login-form, .contact-form { padding: 35px; }
+}
+
+/* Footer responsive adjustments */
+@media (max-width: 768px) {
+  footer .row { text-align: center; }
+  footer .col-md-3 { margin-bottom: 20px; }
+}
+
+</style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light shadow p-3" data-aos="fade-down">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">PetShop</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+         <li class="nav-item"><a class="nav-link" href="food & accessories.html">Food & Accessories</a></li>
+        <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        <li class="nav-item"><a class="nav-link" href="cart.html">Cart</a></li>
+        <li class="nav-item"><a class="nav-link" href="login.html">Login</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<div class="hero" data-aos="fade-up">
+  <h1>Contact Us</h1>
+  <p>We’d love to hear from you! Reach out with any questions or feedback.</p>
+</div>
+
+<!-- Contact Section -->
+<div class="container contact-section" data-aos="fade-up">
+  <h2>Get in Touch</h2>
+  <div class="contact-form" data-aos="fade-up" data-aos-delay="100">
+    <form id="contactForm">
+      <div class="mb-3">
+        <label for="name" class="form-label">Your Name</label>
+        <input type="text" class="form-control" id="name" placeholder="Abisheik" required>
+      </div>
+      <div class="mb-3">
+        <label for="email" class="form-label">Email Address</label>
+        <input type="email" class="form-control" id="email" placeholder="abithamizha@gmail.com" required>
+      </div>
+      <div class="mb-3">
+        <label for="subject" class="form-label">Subject</label>
+        <input type="text" class="form-control" id="subject" placeholder="Subject" required>
+      </div>
+      <div class="mb-3">
+        <label for="message" class="form-label">Message</label>
+        <textarea class="form-control" id="message" rows="5" placeholder="Write your message here..." required></textarea>
+      </div>
+      <button type="submit" class="btn btn-submit">Send Message</button>
+    </form>
+    <p class="text-success mt-3 text-center" id="successMsg" style="display:none;">Your message has been sent! We will contact you soon.</p>
+  </div>
+
+  <!-- Map Placeholder -->
+  <div class="map mt-5" data-aos="fade-up" data-aos-delay="200">
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3935.689744655797!2d77.7958812104937!3d9.448580990591395!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b06cee43cc089f9%3A0x8e354d1b99bfdeb5!2s89%2C%20Patti%20St%2C%20Palaniandavar%20Colony%2C%20Kaliappa%20Nagar%2C%20Sivakasi%2C%20Tamil%20Nadu%20626123!5e0!3m2!1sen!2sin!4v1755596310762!5m2!1sen!2sin" width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+  </div>
+</div>
+
+<!-- Enhanced Footer -->
+<footer class="mt-5" style="background:#ffd166; color:#fff; padding:40px 0;">
+  <div class="container">
+    <div class="row text-center text-md-start">
+      <div class="col-md-3 mb-4" data-aos="fade-up">
+        <h5>Quick Links</h5>
+        <ul class="list-unstyled">
+          <li><a href="index.html" style="color:#fff; text-decoration:none;">Home</a></li>
+          <li><a href="products.html" style="color:#fff; text-decoration:none;">Products</a></li>
+          <li><a href="about.html" style="color:#fff; text-decoration:none;">About</a></li>
+          <li><a href="blog.html" style="color:#fff; text-decoration:none;">Blog</a></li>
+          <li><a href="contact.html" style="color:#fff; text-decoration:none;">Contact</a></li>
+        </ul>
+      </div>
+      <div class="col-md-3 mb-4" data-aos="fade-up" data-aos-delay="100">
+        <h5>Contact Us</h5>
+        <p>📞 +91 95007 81257</p>
+        <p>✉ abithamizha@gmail.com</p>
+        <p>📍 89,patti street ,sivakasi India</p>
+      </div>
+      <div class="col-md-3 mb-4" data-aos="fade-up" data-aos-delay="200">
+        <h5>Newsletter</h5>
+        <p>Subscribe for latest updates</p>
+        <form class="d-flex flex-column">
+          <input type="email" placeholder="Your Email" class="form-control mb-2">
+          <button type="submit" class="btn btn-warning btn-sm">Subscribe</button>
+        </form>
+      </div>
+      <div class="col-md-3 mb-4" data-aos="fade-up" data-aos-delay="300">
+        <h5>Follow Us</h5>
+        <a href="#" class="text-white me-3 fs-4"><i class="bi bi-facebook"></i></a>
+        <a href="#" class="text-white me-3 fs-4"><i class="bi bi-instagram"></i></a>
+        <a href="#" class="text-white fs-4"><i class="bi bi-twitter"></i></a>
+      </div>
+    </div>
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+    <hr style="border-color: rgba(0, 0, 0, 0.3);">
+    <div class="text-center mt-3">
+      <p>© 2025 PetShop. All Rights Reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init();
+
+  // Form Submission Simulation
+  const form = document.getElementById('contactForm');
+  const successMsg = document.getElementById('successMsg');
+
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    form.reset();
+    successMsg.style.display = 'block';
+    setTimeout(()=>{ successMsg.style.display='none'; }, 4000);
+  });
+</script>
+</body>
+</html>
