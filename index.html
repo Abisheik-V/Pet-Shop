@@ -11,7 +11,7 @@
   .navbar { background:#5ab9ea; }
   .navbar-brand, .nav-link { color:#fff !important; font-weight: bolder; }
   .nav-link:hover { color:#ffd166 !important; }
-  .hero { background:url('assets/images/406452760_31e75eaa-c652-4b1e-bd93-0572101ee3f6.jpg') no-repeat center center; background-size:cover; height:70vh; display:flex; align-items:center; justify-content:center; color:#fff; text-align:center; }
+  .hero { background:url('assets/images/406452760_31e75eaa-c652-4b1e-bd93-0572101ee3f6.jpg') no-repeat center center; background-size:cover; height:70vh; display:flex; align-items:center; justify-content:center; color:#fff; text-align:center; overflow-x: hidden; }
   .hero h1 { font-size:3rem; font-weight:bold; }
   .hero p { font-size:1.2rem; margin-bottom:20px; }
   .btn-shop { background:#ffd166; color:#333; font-weight:bold; }
@@ -32,48 +32,49 @@
   footer a:hover {
       color: hsl(125, 20%, 13%) !important;
     }
-  @media(max-width:768px){ .hero h1{font-size:2rem;} .hero p{font-size:1rem;} }
-  /* Small devices (phones, 0px - 576px) */
+/* Small devices (phones, up to 576px) */
 @media (max-width: 576px) {
-  .hero h1 { font-size: 2rem; }
-  .hero p { font-size: 1rem; }
-  .about-section p, .contact-section p, .blog-card-body p { font-size: 0.9rem; }
+  .hero h1 { font-size: 1.8rem; }
+  .hero p { font-size: 0.9rem; }
   .navbar-nav { text-align: center; }
-  .blog-card img { height: 150px; }
-  .team-card img { width: 120px; height: 120px; }
-  .login-form, .contact-form { padding: 20px; }
-  .btn { font-size: 0.9rem; }
+  .product-card img { height: 150px; }
+  .team-card img { width: 100px; height: 100px; }
+  .login-form, .contact-form { padding: 15px; }
+  .btn { font-size: 0.85rem; }
+  footer .row { text-align: center; }
+  footer .col-md-3 { margin-bottom: 15px; }
 }
 
 /* Medium devices (tablets, 577px - 768px) */
 @media (min-width: 577px) and (max-width: 768px) {
-  .hero h1 { font-size: 2.5rem; }
-  .hero p { font-size: 1.1rem; }
-  .about-section p, .contact-section p, .blog-card-body p { font-size: 1rem; }
-  .team-card img { width: 140px; height: 140px; }
-  .blog-card img { height: 180px; }
-  .login-form, .contact-form { padding: 25px; }
+  .hero h1 { font-size: 2.3rem; }
+  .hero p { font-size: 1rem; }
+  .product-card img { height: 180px; }
+  .team-card img { width: 130px; height: 130px; }
+  .login-form, .contact-form { padding: 20px; }
+  .btn { font-size: 0.9rem; }
 }
 
-/* Large devices (desktops, 769px - 1200px) */
+/* Large devices (small desktops/laptops, 769px - 1200px) */
 @media (min-width: 769px) and (max-width: 1200px) {
-  .hero h1 { font-size: 2.8rem; }
-  .hero p { font-size: 1.15rem; }
-  .about-section p, .contact-section p, .blog-card-body p { font-size: 1.05rem; }
-  .team-card img { width: 160px; height: 160px; }
-  .blog-card img { height: 200px; }
-  .login-form, .contact-form { padding: 30px; }
+  .hero h1 { font-size: 2.7rem; }
+  .hero p { font-size: 1.1rem; }
+  .product-card img { height: 200px; }
+  .team-card img { width: 150px; height: 150px; }
+  .login-form, .contact-form { padding: 25px; }
+  .btn { font-size: 1rem; }
 }
 
-/* Extra large devices (large desktops, 1201px+) */
+/* Extra large devices (large desktops, 1201px and up) */
 @media (min-width: 1201px) {
   .hero h1 { font-size: 3rem; }
   .hero p { font-size: 1.2rem; }
-  .about-section p, .contact-section p, .blog-card-body p { font-size: 1.1rem; }
+  .product-card img { height: 220px; }
   .team-card img { width: 180px; height: 180px; }
-  .blog-card img { height: 220px; }
-  .login-form, .contact-form { padding: 35px; }
+  .login-form, .contact-form { padding: 30px; }
+  .btn { font-size: 1.05rem; }
 }
+
 
 /* Footer responsive adjustments */
 @media (max-width: 768px) {
